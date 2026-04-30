@@ -1,0 +1,113 @@
+{
+  "nav": {
+    "brand": {
+      "name": "Evan M. Taylor"
+    },
+    "items": [
+      {
+        "text": "About",
+        "href": "#about"
+      },
+      {
+        "text": "Work",
+        "href": "#work"
+      },
+      {
+        "text": "Contact",
+        "href": "#contact"
+      }
+    ]
+  },
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Evan M. Taylor",
+    "title": "Full-Stack Software Engineer",
+    "description": "I build scalable, high-performance web applications with clean code and modern architecture. Specializing in full-stack development and DevOps automation.",
+    "primaryCTA": {
+      "text": "View My Projects",
+      "href": "#work"
+    },
+    "secondaryCTA": {
+      "text": "Let's Collaborate",
+      "href": "#contact"
+    },
+    "imageKeywords": "software-engineer,workspace,technology,professional,code"
+  },
+  "about": {
+    "badge": "About Me",
+    "title": "My Engineering Journey",
+    "bio": [
+      "With over 5 years of hands-on experience in software development, I'm passionate about building intuitive web applications that solve real-world problems. My background spans from backend architecture to frontend design, always with a focus on performance and scalability.",
+      "I specialize in JavaScript ecosystems (Node.js, React, Vue.js), cloud infrastructure (AWS, Google Cloud), and CI/CD pipelines. I also contribute to open-source projects and share technical insights through my blog."
+    ],
+    "highlights": [
+      {
+        "value": "25+",
+        "label": "Production Applications"
+      },
+      {
+        "value": "5+",
+        "label": "Years of Professional Experience"
+      },
+      {
+        "value": "100%",
+        "label": "Client Satisfaction Rate"
+      }
+    ]
+  },
+  "work": {
+    "badge": "Portfolio",
+    "title": "Featured Software Projects",
+    "projects": [
+      {
+        "title": "TaskFlow - Agile Project Management Tool",
+        "category": "Web Application",
+        "description": "A cloud-based project management platform for remote teams with Kanban boards, sprint tracking, and real-time collaboration. Built with React, Node.js, and PostgreSQL.",
+        "imageKeywords": "project-management,software,workspace,code,technology",
+        "tags": [
+          "React",
+          "Node.js",
+          "PostgreSQL",
+          "Agile"
+        ]
+      },
+      {
+        "title": "DataVault - Secure Data Storage API",
+        "category": "Backend API",
+        "description": "A RESTful API with JWT authentication for secure data storage, encryption at rest, and real-time analytics. Deployed on AWS with Docker and Kubernetes for scalability.",
+        "imageKeywords": "api,cloud,technology,security,software",
+        "tags": [
+          "Node.js",
+          "AWS",
+          "Docker",
+          "Kubernetes"
+        ]
+      },
+      {
+        "title": "DevOps Dashboard - CI/CD Monitoring",
+        "category": "DevOps Tool",
+        "description": "A real-time dashboard for monitoring CI/CD pipelines with Jenkins, GitHub Actions, and Terraform integrations. Built with Vue.js and deployed on Google Cloud Run.",
+        "imageKeywords": "devops,ci-cd,automation,cloud,software",
+        "tags": [
+          "Vue.js",
+          "Google Cloud",
+          "Jenkins",
+          "Terraform"
+        ]
+      }
+    ]
+  },
+  "contact": {
+    "badge": "Contact",
+    "title": "Let's Build Something Great",
+    "description": "Whether you're looking for a full-stack developer, need a DevOps consultant, or want to discuss a new project idea, I'd love to help.",
+    "email": "evan.taylor@example.com"
+  },
+  "footer": {
+    "brand": {
+      "name": "Evan M. Taylor",
+      "tagline": "Building the Future with Code"
+    },
+    "copyright": "\u00a9 2026 Evan M. Taylor. All rights reserved."
+  }
+}
